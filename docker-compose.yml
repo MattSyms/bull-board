@@ -1,0 +1,13 @@
+services:
+  node:
+    image: node:22
+    user: node
+    working_dir: /home/node/bull-board
+    command: tail -f /dev/null
+    ports:
+      - 3000:3000
+    volumes:
+      - ./:/home/node/bull-board
+
+  redis:
+    image: redis

@@ -1,0 +1,28 @@
+{
+  "name": "bull-board",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch index.ts",
+    "update": "ncu",
+    "compile": "tsc",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "type": "module",
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "@bull-board/fastify": "6.14.2",
+    "bull": "^4.16",
+    "bullmq": "^5.63",
+    "dotenv": "^17.2",
+    "fastify": "^5.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10",
+    "@types/redis-info": "^3.0",
+    "npm-check-updates": "^19.1",
+    "tsx": "^4.20",
+    "typescript": "^5.9"
+  }
+}
